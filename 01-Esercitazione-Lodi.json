@@ -1,0 +1,41 @@
+[
+    {
+      "nome" : "Giannalisa",
+      "cognome" : "Romeo",
+      "luogo_nascita" : "Messina",
+      "provincia_nascita" : "ME",
+      "titolo_studio" : "Laurea triennale",
+      "anno_titolo" : 2007,
+      "lode" : false,
+      "universita" : "UNIRC"
+    },
+    {
+      "nome" : "Gloria",
+      "cognome" : "Candido",
+      "luogo_nascita" : "Padova",
+      "provincia_nascita" : "PD",
+      "titolo_studio" : "Laurea triennale",
+      "anno_titolo" : 2009,
+      "lode" : false,
+      "universita" : "UNIBO"
+    },
+    {
+      "nome" : "Maddalena",
+      "cognome" : "Vannini",
+      "luogo_nascita" : "Bologna",
+      "provincia_nascita" : "BO",
+      "titolo_studio" : "Laurea Magistrale",
+      "anno_titolo" : 2014,
+      "lode" : false,
+      "universita" : "UNIBO"
+    },
+    {
+      "nome" : "Alessia",
+      "cognome" : "De Luca",
+      "luogo_nascita" : "Ascoli Piceno",
+      "provincia_nascita" : "AP",
+      "titolo_studio" : "Laurea triennale",
+      "anno_titolo" : 2024,
+      "lode" : false,
+      "universita" : "UNIBO"
+    }]
